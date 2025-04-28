@@ -5,7 +5,10 @@ _Wiki dans le cadre du cours (8RVL201 - Réalité virtuelle et environnements im
 ## Expérience initiale
 Arnaud : Pour ma part, cela fait plusieurs années que j'apprends en autodidacte des moteurs et logiciels 3D. Je suis en freelance depuis un an et je travaille sur des projets concrets dans ce domaine. Je n'avais aucune connaissance pratique sur Unity, hormis de connaître le moteur légèrement. J'avais des connaissances sur le moteur Unreal Engine & Source Engine en amont. Mon intérêt pour ce cours était la découverte de la VR, de son implémentation et des possibilités avec des travaux/projets concrets.
 
+Romain : Pour ma part, j'ai déjà eu l'occasion de développer un jeu en 3D sur Unity (non VR) dans le cadre de mes études à EPITA, en France. Je n'avais cependant encore jamais travaillé sur un projet en réalité virtuelle avant ce cours. J'ai cependant une certaine familiarité avec la VR en tant qu'utilisateur, ayant joué à de nombreux jeux en réalité virtuelle. Mon intérêt principal pour ce cours était de découvrir la différence entre le développement classique sur Unity et le développement en informatique spatiale, en expérimentant directement les spécificités de la VR.
+
 ## Contributions
 
+Romain : J'ai contribué au projet en travaillant sur la sélection des anomalies dans le jeu, sur la mise en place du déplacement du joueur ainsi que sur la réflexion autour du gameplay général. Ce projet m'a permis d'apprendre concrètement comment développer un jeu en réalité virtuelle avec Unity, en comprenant notamment les spécificités liées à l'interaction et au déplacement dans un environnement VR.
 
 ## Autocritiques
