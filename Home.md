@@ -12,4 +12,5 @@ Kyriann : Au début du projet, je n'avais pas d'expérience spécifique dans le 
 
 Romain : J'ai contribué au projet en travaillant sur la sélection des anomalies dans le jeu, sur la mise en place du déplacement du joueur ainsi que sur la réflexion autour du gameplay général. Ce projet m'a permis d'apprendre concrètement comment développer un jeu en réalité virtuelle avec Unity, en comprenant notamment les spécificités liées à l'interaction et au déplacement dans un environnement VR.
 
+Kyriann : Au cours du projet, je me suis principalement occupé du level design, en assurant une organisation cohérente et immersive de l'environnement. J'ai également pris en charge l'obtention des assets nécessaires (modèles 3D, textures, etc.) ainsi que tout le travail lié au scaling pour garantir un rendu réaliste et crédible en réalité virtuelle. Enfin, j'ai contribué à la création d'anomalies qui constituent le coeur de notre jeu.
 ## Autocritiques
