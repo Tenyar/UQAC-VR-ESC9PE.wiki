@@ -16,3 +16,4 @@ Romain : J'ai contribué au projet en travaillant sur la sélection des anomalie
 
 Kyriann : Au cours du projet, je me suis principalement occupé du level design, en assurant une organisation cohérente et immersive de l'environnement. J'ai également pris en charge l'obtention des assets nécessaires (modèles 3D, textures, etc.) ainsi que tout le travail lié au scaling pour garantir un rendu réaliste et crédible en réalité virtuelle. Enfin, j'ai contribué à la création d'anomalies qui constituent le coeur de notre jeu.
 ## Autocritiques
+Arnaud : je pense qu'on aurait pu peaufiner un peu plus le jeu avec plus de motivation. Je pense aussi qu'on à réussi à trouver un concept accrocheur et assez versatile pour de l'informatique spatial dans le jeu vidéo. Il manque certaines fonctionnalités qui n'ont pas eu le temps d'être implémentées au complet. 
